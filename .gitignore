@@ -1,0 +1,9 @@
+# Compiled binaries
+cshell
+a.out
+
+# Object files
+*.o
+
+# VS Code specific folders
+.vscode/
